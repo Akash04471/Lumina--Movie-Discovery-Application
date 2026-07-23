@@ -1,0 +1,16 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Favorite {
+  id          Int      @id @default(autoincrement())
+  movieId     Int      @unique
+  title       String
+  posterPath  String?
+  addedAt     DateTime @default(now())
+}
