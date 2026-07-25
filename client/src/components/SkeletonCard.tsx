@@ -6,7 +6,7 @@ interface SkeletonCardProps {
 
 export const SkeletonCard: React.FC = () => {
   return (
-    <div className="relative rounded-2xl bg-white/[0.03] border border-white/5 overflow-hidden flex flex-col h-full animate-pulse shadow-lg">
+    <div className="relative rounded-2xl bg-white/[0.03] border border-white/5 overflow-hidden flex flex-col h-full w-full animate-pulse shadow-lg">
       {/* Poster Skeleton */}
       <div className="aspect-[2/3] w-full bg-white/10 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent animate-shimmer" />
@@ -28,7 +28,7 @@ export const SkeletonCard: React.FC = () => {
 
 export const SkeletonGrid: React.FC<SkeletonCardProps> = ({ count = 10 }) => {
   return (
-    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 xl:grid-cols-6 gap-4 sm:gap-6">
+    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 sm:gap-8 w-full max-w-7xl mx-auto justify-center items-stretch">
       {Array.from({ length: count }).map((_, idx) => (
         <SkeletonCard key={idx} />
       ))}

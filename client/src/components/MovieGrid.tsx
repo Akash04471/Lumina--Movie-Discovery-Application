@@ -14,7 +14,7 @@ export const MovieGrid: React.FC<MovieGridProps> = ({
   onToggleFavorite,
 }) => {
   return (
-    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 xl:grid-cols-6 gap-4 sm:gap-6">
+    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 sm:gap-8 w-full max-w-7xl mx-auto justify-center items-stretch">
       {movies.map((movie, index) => (
         <MovieCard
           key={`${movie.id}-${index}`}

@@ -12,9 +12,9 @@ export default function PosterMarquee({ onSelectMovie }: PosterMarqueeProps) {
   const row2 = [...[...movies].reverse(), ...[...movies].reverse(), ...[...movies].reverse()];
 
   return (
-    <section id="discover" className="relative py-20 md:py-28 bg-[#07070a] border-y border-white/5 overflow-hidden">
+    <section id="discover" className="relative py-24 md:py-36 bg-[#07070a] border-y border-white/5 overflow-hidden z-10">
       {/* Section Title */}
-      <div className="max-w-7xl mx-auto px-6 mb-12 text-center">
+      <div className="max-w-7xl mx-auto px-6 mb-16 md:mb-20 text-center">
         <div className="inline-block px-3.5 py-1 rounded-full bg-red-500/10 border border-red-500/20 text-red-500 text-xs font-bold uppercase tracking-widest mb-3">
           Trending Now
         </div>
@@ -26,8 +26,8 @@ export default function PosterMarquee({ onSelectMovie }: PosterMarqueeProps) {
         </p>
       </div>
 
-      {/* Marquee Track Container */}
-      <div className="marquee-container space-y-6 relative z-10">
+      {/* Marquee Track Container with fixed bounds */}
+      <div className="marquee-container space-y-6 md:space-y-8 relative z-10 overflow-hidden py-4">
         {/* Left & Right Fade Overlays */}
         <div className="absolute top-0 bottom-0 left-0 w-24 md:w-44 bg-gradient-to-r from-[#07070a] to-transparent z-20 pointer-events-none" />
         <div className="absolute top-0 bottom-0 right-0 w-24 md:w-44 bg-gradient-to-l from-[#07070a] to-transparent z-20 pointer-events-none" />
